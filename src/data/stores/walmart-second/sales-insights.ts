@@ -14,8 +14,8 @@ export const walmartSecondDataConfig: Omit<
   timeSeriesSeed: 42,
   timeSeriesProfile: "volatile-bursts",
   rangeStart: "2024-05-01",
-  rangeEnd: "2026-11-28",
-  targetSales: 315453.17,
+  rangeEnd: "2026-11-29",
+  targetSales: 318888.52,
 };
 
 function buildTableRows(
