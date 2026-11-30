@@ -14,8 +14,8 @@ export const walmartMainDataConfig: Omit<
   timeSeriesSeed: 99,
   timeSeriesProfile: "spike-collapse",
   rangeStart: "2024-01-01",
-  rangeEnd: "2026-11-30",
-  targetSales: 626115.89,
+  rangeEnd: "2026-12-01",
+  targetSales: 627803.87,
 };
 
 function buildTableRows(
